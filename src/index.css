@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html{
+  scroll-behavior:smooth;
+}
+
+
+body{
+  margin:0;
+  font-family:system-ui,sans-serif;
+}
+*{
+
+box-sizing:border-box;
+
+}
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#FFD43B;
+
+border-radius:20px;
+
+}
+
+.floating{
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.spinSlow{
+
+animation:spin 15s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+.gradient{
+
+background:linear-gradient(135deg,#FFE066,#FFF4B2,#FFF9DB);
+
+}
+
+.title{
+
+font-size:60px;
+
+font-weight:900;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:25px;
+
+padding:30px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.1);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px) scale(1.03);
+
+}
